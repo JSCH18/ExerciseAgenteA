@@ -4,14 +4,13 @@
  */
 package co.edu.sena.exerciseagentea.controller;
 
-import co.edu.sena.exerciseagentea.controller.IRoleController;
 import co.edu.sena.exerciseagentea.db.DBRole;
 import co.edu.sena.exerciseagentea.model.Role;
 import java.util.List;
 
 /**
- * Fecha: 26 / 11 / 2026
- * @author camilo
+ * Fecha: 26/11/2026
+ * @author afescobarv
  * Objetivo: controlador rol
  */
 public class RoleController implements IRoleController{
@@ -20,7 +19,7 @@ public class RoleController implements IRoleController{
     
     @Override
     public Role find(int id) throws Exception {
-         if(id == 0)
+        if(id == 0)
         {
             throw new Exception("El id es obligatorio");
         }
@@ -31,5 +30,6 @@ public class RoleController implements IRoleController{
     @Override
     public List<Role> findAll() throws Exception {
         return dbRole.findAll();
-    }    
+    }
+    
 }

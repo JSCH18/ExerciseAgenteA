@@ -17,6 +17,10 @@ import java.util.List;
 public class UserController implements ILineController {
     private List<Line> lineList = DataStore.getLineList();
 
+    public UserController() {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
+
     @Override
     public void insert(Line line) throws Exception {
         if(line == null)

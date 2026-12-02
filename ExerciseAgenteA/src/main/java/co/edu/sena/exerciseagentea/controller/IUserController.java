@@ -8,9 +8,9 @@ import co.edu.sena.exerciseagentea.model.User;
 import java.util.List;
 
 /**
- * Fecha: 29/10/2026
+ * Fecha: 26/11/2026
  * @author afescobarv
- * Objetivo: interface controlador linea
+ * Objetivo: interface controlador user
  */
 public interface IUserController {
     public void insert(User user) throws Exception;

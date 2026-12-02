@@ -10,9 +10,9 @@ import java.util.List;
 /**
  * Fecha: 26/11/2026
  * @author afescobarv
- * Objetivo: interface controlador Rol
+ * Objetivo: interface controlador rol
  */
-public interface IRoleController {
+public interface IRoleController {    
     public Role find(int id) throws Exception;
     public List<Role> findAll() throws Exception;
 }

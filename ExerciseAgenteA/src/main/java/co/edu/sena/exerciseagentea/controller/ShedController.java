@@ -3,13 +3,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package co.edu.sena.exerciseagentea.controller;
+
 import co.edu.sena.exerciseagentea.db.DBShed;
 import co.edu.sena.exerciseagentea.model.Shed;
 import java.util.List;
 
 /**
- * Fecha: 28 / 10 / 2026
- * @author Juan José Lozano Holguín
+ * Fecha: 28/10/2026
+ * @author afescobarv
  * Objetivo: controlador galpón
  */
 public class ShedController implements IShedController{
@@ -90,7 +91,7 @@ public class ShedController implements IShedController{
         if(id == 0)
         {
             throw new Exception("El número es obligatorio");
-        }
+        } 
         
         return dbShed.find(id);
     }
@@ -99,4 +100,5 @@ public class ShedController implements IShedController{
     public List<Shed> findAll() throws Exception {
         return dbShed.findAll();
     }
+    
 }
