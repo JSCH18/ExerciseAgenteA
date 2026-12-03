@@ -12,7 +12,7 @@ import java.sql.Statement;
 
 /**
  * Fecha: 25/11/2026
- * @author afescobar
+ * @author: JSCH18
  * Objetivo: clase para conexion a base de datos
  */
 public class DBConnection {

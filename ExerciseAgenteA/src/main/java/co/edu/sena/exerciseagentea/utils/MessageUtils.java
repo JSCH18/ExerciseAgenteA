@@ -8,7 +8,7 @@ import javax.swing.JOptionPane;
 
 /**
  * Fecha: 28/10/2026
- * @author afescobarv
+ * autor: JSCH18
  * Objetivo: utileria para mensajes en pantalla
  */
 public class MessageUtils {

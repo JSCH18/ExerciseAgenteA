@@ -6,7 +6,7 @@ package co.edu.sena.exerciseagentea.db;
 
 /**
  * Fecha: 25/11/2026
- * @author afescobar
+ * @author JSCH18
  * Objetivo: clase para probar conexion a base de datos
  */
 public class TestConnection {

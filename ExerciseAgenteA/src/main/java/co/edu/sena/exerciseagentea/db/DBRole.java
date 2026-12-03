@@ -16,7 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Fecha:
+ * Fecha: 3/12/2026
  * @author JSCH18
  * Objetivo: Clase para conexion a tabla role
  */

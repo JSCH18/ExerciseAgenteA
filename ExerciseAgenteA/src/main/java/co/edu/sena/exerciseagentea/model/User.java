@@ -4,12 +4,13 @@
  */
 package co.edu.sena.exerciseagentea.model;
 
+
 /**
  * Fecha: 26/11/2026
- * @author JSCH18
+* autor: JSCH18
+ * Objetivo: modelo usuario
  */
 public class User {
-    
     private int id;
     private long document;
     private String fullname;
@@ -87,9 +88,6 @@ public class User {
         this.status = status;
     }
 
-    public Object getFullame() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
     
     
 }

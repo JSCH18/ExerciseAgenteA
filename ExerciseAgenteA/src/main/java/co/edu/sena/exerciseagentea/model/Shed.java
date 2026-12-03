@@ -6,7 +6,7 @@ package co.edu.sena.exerciseagentea.model;
 
 /**
  * Fecha: 28/10/2026
- * @author afescobarv
+ * autor: JSCH18
  * Objetivo: modelo galpón
  */
 public class Shed {

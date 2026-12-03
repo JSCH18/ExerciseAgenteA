@@ -13,8 +13,8 @@ import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
 
 /**
- * Fecha: 29/10/2026
- * @author afescobarv
+ * Fecha: 03/12/2026
+ * autor: JSCH18
  * Objetivo: vista linea
  */
 public class JFrameLine extends javax.swing.JFrame {

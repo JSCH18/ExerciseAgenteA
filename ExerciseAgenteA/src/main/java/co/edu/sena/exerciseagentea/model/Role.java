@@ -5,7 +5,7 @@
 package co.edu.sena.exerciseagentea.model;
 
 /**
- *
+ * fecha: 3/12/2026
  * @author JSCH18
  * objetivo: modelo rol
  */

@@ -6,7 +6,7 @@ package co.edu.sena.exerciseagentea.model;
 
 /**
  * Fecha: 29/10/2026
- * @author afescobarv
+ * @author JSCH18
  * Objetivo: modelo línea
  */
 public class Line {

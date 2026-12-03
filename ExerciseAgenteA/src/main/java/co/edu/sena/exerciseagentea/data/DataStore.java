@@ -11,7 +11,7 @@ import java.util.List;
 
 /**
  * Fecha: 28/10/2026
- * @author afescobarv
+ * @author JSCH18
  * Objetivo: almacen de datos o listas de datos
  */
 public class DataStore {

@@ -14,7 +14,7 @@ import java.util.List;
 
 /**
  * Fecha: 25/11/2026
- * @author afescobar
+ * @author JSCH18
  * Objetivo: clase para conexion a tabla line
  */
 public class DBLine extends DBConnection{
