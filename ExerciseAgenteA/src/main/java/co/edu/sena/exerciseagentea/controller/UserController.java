@@ -4,75 +4,94 @@
  */
 package co.edu.sena.exerciseagentea.controller;
 
-import co.edu.sena.exerciseagentea.data.DataStore;
-import co.edu.sena.exerciseagentea.model.Line;
+import co.edu.sena.exerciseagentea.model.User;
+import co.edu.sena.exerciseagentea.persistence.UserFacade;
 import java.util.List;
 
 
 /**
- * Fecha: 29/10/2026
- * @author afescobarv
- * Objetivo: controlador linea
+ * Fecha: 26 / 11 / 2026
+ * @author Juan Sebastian Caro Henao
+ * Objetivo: controlador usuario
  */
-public class UserController implements ILineController {
-    private List<Line> lineList = DataStore.getLineList();
-
-    public UserController() {
-        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
-    }
+public class UserController implements IUserController {
+    private UserFacade userFacade = new UserFacade();    
 
     @Override
-    public void insert(Line line) throws Exception {
-        if(line == null)
+    public void insert(User user) throws Exception {
+        if(user == null)
         {
-            throw new Exception("La Línea está vacía");
+            throw new Exception("El usuario está vacío");
         }
         
-        if(line.getId() == 0)
+        if(user.getDocument() == 0)
         {
-            throw new Exception("El Id es obligatorio");
+            throw new Exception("El documento es obligatorio");
         }
         
-        if("".equals(line.getName()))
+        if("".equals(user.getFullname()))
         {
             throw new Exception("El nombre es obligatorio");
         }
         
-        lineList.add(line);
+        if("".equals(user.getEmail()))
+        {
+            throw new Exception("El correo es obligatorio");
+        }
+        
+        if("".equals(user.getPassword()))
+        {
+            throw new Exception("El estado es obligatorio");
+        }
+        
+        if(user.getRoleId() == null)
+        {
+            throw new Exception("El rol es obligatorio");
+        }
+        
+        userFacade.create(user);
     }
 
     @Override
-    public void update(Line line) throws Exception {
-        if(line == null)
+    public void update(User user) throws Exception {
+        if(user == null)
         {
-            throw new Exception("La Línea está vacía");
+            throw new Exception("El usuario está vacío");
         }
         
-        if(line.getId() == 0)
+        if(user.getDocument() == 0)
         {
-            throw new Exception("El Id es obligatorio");
+            throw new Exception("El documento es obligatorio");
         }
         
-        if("".equals(line.getName()))
+        if("".equals(user.getFullname()))
         {
             throw new Exception("El nombre es obligatorio");
         }
         
-        //verificar existencia de la linea a actualizar
-        boolean exists = false;
-        for (int i = 0; i < lineList.size(); i++) {
-            if(lineList.get(i).getId() == line.getId())
-            {
-                lineList.set(i, line);  //actualiza
-                exists = true;
-                break;
-            }
+        if("".equals(user.getEmail()))
+        {
+            throw new Exception("El correo es obligatorio");
         }
         
-        if(!exists)
+        if("".equals(user.getPassword()))
         {
-            throw new Exception("La línea no existe");
-        } 
+            throw new Exception("El estado es obligatorio");
+        }
+        
+        if(user.getRoleId() == null)
+        {
+            throw new Exception("El rol es obligatorio");
+        }
+        
+        //verificar existencia antes de actualizar
+        User userExist = find(user.getId());
+        if(userExist == null)
+        {
+            throw new Exception("No existe el registro a actualizar");
+        }
+        
+        userFacade.edit(user);
     }
 
     @Override
@@ -83,44 +102,28 @@ public class UserController implements ILineController {
         }
         
         //verificar existencia de la linea a eliminar
-        boolean exists = false;
-        for (int i = 0; i < lineList.size(); i++) {
-            if(lineList.get(i).getId() == id)
-            {
-                lineList.remove(i);  //elimina
-                exists = true;
-                break;
-            }
+        User userExist = find(id);
+        if(userExist == null)
+        {
+            throw new Exception("No existe el registro a actualizar");
         }
         
-        if(!exists)
-        {
-            throw new Exception("La línea no existe");
-        } 
+        userFacade.remove(userExist);
     }
 
     @Override
-    public Line find(int id) throws Exception {
+    public User find(int id) throws Exception {
         if(id == 0)
         {
             throw new Exception("El id es obligatorio");
         }
         
-        Line line = null;
-        for (Line l : lineList) {
-            if(l.getId() == id)
-            {
-                line = l;
-                break;
-            }
-        } 
-        
-        return line;
+        return userFacade.find(id);
     }
 
     @Override
-    public List<Line> findAll() throws Exception {
-        return lineList;
+    public List<User> findAll() throws Exception {
+        return userFacade.findAll();
     }
     
 }

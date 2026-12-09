@@ -5,9 +5,8 @@
 package co.edu.sena.exerciseagentea.controller;
 
 import co.edu.sena.exerciseagentea.controller.ILineController;
-import co.edu.sena.exerciseagentea.data.DataStore;
-import co.edu.sena.exerciseagentea.db.DBLine;
 import co.edu.sena.exerciseagentea.model.Line;
+import co.edu.sena.exerciseagentea.persistence.LineFacade;
 
 import java.util.List;
 
@@ -18,22 +17,22 @@ import java.util.List;
  * Objetivo: controlador linea
  */
 public class LineController implements ILineController {
-    private DBLine dbLine = new DBLine();
-    private List<Line> lineList = DataStore.getLineList();
+    private LineFacade LineFacade = new LineFacade();
+    
 
     @Override
-    public void insert(Line line) throws Exception {
-        if(line == null)
+    public void insert(Line Line) throws Exception {
+        if(Line == null)
         {
             throw new Exception("La Línea está vacía");
         }
         
-        if("".equals(line.getName()))
+        if("".equals(Line.getName()))
         {
             throw new Exception("El nombre es obligatorio");
         }
         
-        dbLine.insert(line);
+        LineFacade.create(Line);
     }
 
     @Override
@@ -60,7 +59,7 @@ public class LineController implements ILineController {
             throw new Exception("No existe el registro a actualizar");
         }
         
-        dbLine.update(line);
+        LineFacade.edit(line);
     }
 
     @Override
@@ -77,7 +76,7 @@ public class LineController implements ILineController {
             throw new Exception("No existe el registro a eliminar");
         }
         
-        dbLine.delete(id);
+        LineFacade.remove(lineExist);
     }
 
     @Override
@@ -87,12 +86,12 @@ public class LineController implements ILineController {
             throw new Exception("El id es obligatorio");
         }
         
-        return (Line) dbLine.find(id);
+        return (Line) LineFacade.find(id);
     }
 
     @Override
      public List<Line> findAll() throws Exception {
-        return dbLine.findAll();
+        return LineFacade.findAll();
                 
     }
     

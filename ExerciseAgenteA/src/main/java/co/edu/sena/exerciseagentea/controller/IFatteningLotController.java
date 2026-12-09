@@ -8,15 +8,9 @@ import co.edu.sena.exerciseagentea.model.FatteningLot;
 import java.util.List;
 
 public interface IFatteningLotController {
-
-    public void save(FatteningLot fatteningLot);
-
-    public void update(FatteningLot fatteningLot);
-
-    public void delete(int id);
-
-    public FatteningLot findById(int id);
-
-    public List<FatteningLot> findAll();
-
+    public void insert(FatteningLot fatteningLot) throws Exception;
+    public void update(FatteningLot fatteningLot) throws Exception;
+    public void delete(int id) throws Exception;
+    public FatteningLot find(int id) throws Exception;
+    public List<FatteningLot> findAll() throws Exception;
 }
