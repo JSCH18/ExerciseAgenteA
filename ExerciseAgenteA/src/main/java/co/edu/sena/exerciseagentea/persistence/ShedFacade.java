@@ -7,15 +7,13 @@ package co.edu.sena.exerciseagentea.persistence;
 import co.edu.sena.exerciseagentea.model.Shed;
 
 /**
- *
- * @author Aprendiz
+ * Fecha: 09 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * Objetivo: fachada modelo galpon
  */
-public class ShedFacade extends AbstractFacade<Shed> {
+public class ShedFacade extends AbstractFacade<Shed>{
     
-     public ShedFacade() {
-       super(Shed.class);
-   }  
-    
-     
-     
+    public ShedFacade() {
+        super(Shed.class);
+    }
 }

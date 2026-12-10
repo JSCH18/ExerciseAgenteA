@@ -9,8 +9,8 @@ import co.edu.sena.exerciseagentea.persistence.RoleFacade;
 import java.util.List;
 
 /**
- * Fecha: 26/11/2026
- * @author afescobarv
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
  * Objetivo: controlador rol
  */
 public class RoleController implements IRoleController{

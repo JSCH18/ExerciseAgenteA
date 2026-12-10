@@ -9,8 +9,20 @@
     <description>Ejemplo conexiones a base de datos con JDBC</description>
     <developers>
         <developer>
-            <name>Andres Escobar</name>
-            <email>afescobarv@sena.edu.co</email>
+            <name>Juan José Lozano Holguín</name>
+            <email>juanjoselozanoh705@gmail.com</email>
+        </developer>
+        <developer>
+            <name>Harrynson Suarez</name>
+            <email>suarezharry38@gmail.com</email>
+        </developer>
+        <developer>
+            <name>Juan Sebastian Caro</name>
+            <email>juansebastiancaro81@gmail.com</email>
+        </developer>
+        <developer>
+            <name>Luis Fernando Longa</name>
+            <email>nandolonga43@gmail.com</email>
         </developer>
     </developers>
     <properties>

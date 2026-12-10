@@ -12,8 +12,8 @@ import java.util.List;
 
 
 /**
- * Fecha: 29/10/2026
- * @author camilo
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
  * Objetivo: controlador linea
  */
 public class LineController implements ILineController {

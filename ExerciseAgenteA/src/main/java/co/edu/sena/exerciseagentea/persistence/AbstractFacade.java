@@ -10,8 +10,9 @@ import javax.persistence.EntityTransaction;
 import javax.persistence.criteria.CriteriaQuery;
 
 /**
- *
- * @author sena
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * objetivo: Fachada
  */
 public abstract class AbstractFacade<T> {
 

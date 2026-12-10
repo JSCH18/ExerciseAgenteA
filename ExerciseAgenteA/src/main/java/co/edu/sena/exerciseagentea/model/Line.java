@@ -18,8 +18,9 @@ import javax.persistence.OneToMany;
 import javax.persistence.Table;
 
 /**
- *
- * @author Aprendiz
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * objetivo:
  */
 @Entity
 @Table(name = "line")

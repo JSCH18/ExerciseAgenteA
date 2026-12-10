@@ -7,10 +7,11 @@ package co.edu.sena.exerciseagentea.persistence;
 import co.edu.sena.exerciseagentea.model.Line;
 
 /**
- * Fecha: 9/12/2026
- * @author JSCH18
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
  * Objetivo: Fachada modelo linea
  */
+
 public class LineFacade extends AbstractFacade<Line>{
     
    public LineFacade() {

@@ -7,8 +7,9 @@ package co.edu.sena.exerciseagentea.persistence;
 import co.edu.sena.exerciseagentea.model.Role;
 
 /**
- *
- * @author Aprendiz
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * Objetivo: Fachada modelo de rol
  */
 public class RoleFacade extends AbstractFacade<Role> {
     

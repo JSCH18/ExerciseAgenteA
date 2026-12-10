@@ -22,8 +22,9 @@ import javax.persistence.Temporal;
 import javax.persistence.TemporalType;
 
 /**
- *
- * @author Aprendiz
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * objetivo:
  */
 @Entity
 @Table(name = "fattening_lot")

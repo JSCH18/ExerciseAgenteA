@@ -8,8 +8,8 @@ import co.edu.sena.exerciseagentea.model.Shed;
 import java.util.List;
 
 /**
- * Fecha: 28/10/2026
- * @author afescobarv
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
  * Objetivo: interface controlador galpón
  */
 public interface IShedController {

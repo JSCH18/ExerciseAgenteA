@@ -10,8 +10,9 @@ import javax.persistence.NoResultException;
 import javax.persistence.Query;
 
 /**
- *
- * @author Aprendiz
+ * Fecha: 09 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * Objetivo: fachada modelo User
  */
 public class UserFacade extends AbstractFacade<User> {
     

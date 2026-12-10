@@ -7,6 +7,13 @@ package co.edu.sena.exerciseagentea.controller;
 import co.edu.sena.exerciseagentea.model.FatteningLot;
 import java.util.List;
 
+
+/**
+ * Fecha: 03 / 12 / 2026
+ * @author Juan Sebastian Caro Henao
+ * Objetivo:
+ */
+
 public interface IFatteningLotController {
     public void insert(FatteningLot fatteningLot) throws Exception;
     public void update(FatteningLot fatteningLot) throws Exception;
