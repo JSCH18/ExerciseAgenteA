@@ -8,7 +8,7 @@ import javax.swing.JMenuItem;
 
 /**
  * Fecha: 10/12/2026
- * @author camilo
+ * @author JSCH18
  * Objetivo: menú de navegación común para las vistas (excepto el login)
  */
 public class MenuNavegacion {

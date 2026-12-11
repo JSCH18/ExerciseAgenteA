@@ -10,7 +10,7 @@ import co.edu.sena.exerciseagentea.utils.MessageUtils;
 
 /**
  * Fecha: 10 / 12 / 2026
- * @author Juan José Lozano Holguín
+ * @author JSCH18
  * Objetivo: vista inicio sesión
  */
 public class JFrameLogin extends javax.swing.JFrame {
